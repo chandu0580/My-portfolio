@@ -1,0 +1,131 @@
+/* GLASS MORPHISM NAVBAR */
+
+.navbar {
+
+  position: sticky;
+
+  top: 0;
+
+  width: 100%;
+
+  display: flex;
+  justify-content: center;
+
+  padding: 15px 0;
+
+  background: rgba(2, 6, 23, 0.4);
+
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+
+  z-index: 1000;
+
+  transition: all 0.3s ease;
+
+}
+
+
+/* SCROLLED STATE */
+
+.navbar-scrolled {
+
+  background: rgba(2, 6, 23, 0.85);
+
+  box-shadow: 0 4px 20px rgba(0,245,255,0.1);
+
+}
+
+
+/* CONTAINER */
+
+.navbar-container {
+
+  width: 90%;
+  max-width: 1100px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+}
+
+
+/* LOGO */
+
+.logo {
+
+  font-size: 22px;
+  font-weight: bold;
+  color: white;
+
+}
+
+.logo span {
+
+  color: #00f5ff;
+  text-shadow: 0 0 10px #00f5ff;
+
+}
+
+
+/* MENU */
+
+.nav-menu {
+
+  display: flex;
+  list-style: none;
+  gap: 30px;
+
+}
+
+
+/* FIX WHITE COLOR ISSUE */
+
+.nav-menu li a {
+
+  color: #cbd5e1;
+
+  text-decoration: none;
+
+  font-weight: 500;
+
+  cursor: pointer;
+
+  transition: 0.3s ease;
+
+}
+
+
+.nav-menu li a:hover {
+
+  color: #00f5ff;
+
+  text-shadow: 0 0 10px #00f5ff;
+
+}
+
+
+/* CONTACT BUTTON */
+
+.contact-btn {
+
+  border: 1px solid #00f5ff;
+
+  padding: 6px 14px;
+
+  border-radius: 8px;
+
+  color: #00f5ff !important;
+
+}
+
+
+.contact-btn:hover {
+
+  background: #00f5ff;
+
+  color: black !important;
+
+}
